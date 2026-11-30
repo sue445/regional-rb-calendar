@@ -8,7 +8,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'google-github-actions/auth@v3.0.0'
         - 'google-github-actions/setup-gcloud@v3.0.1'
-        - 'ruby/setup-ruby@v1.336.0'
+        - 'ruby/setup-ruby@v1.346.0'
     '.github/workflows/dependabot-manager.yml': []
     '.github/workflows/verify-actions-lockfile.yml': []
 dependencies:
@@ -32,8 +32,8 @@ dependencies:
         commit: 'sha1-aa5489c8933f4cc7a4f7d45035b3b1440c9c10db'
         owner_id: 71461757
         repo_id: 219865964
-    'ruby/setup-ruby@v1.336.0':
-        ref: 'v1.336.0'
-        commit: 'sha1-de492cf36cbab201753d720ce4f4e336cd688c94'
+    'ruby/setup-ruby@v1.346.0':
+        ref: 'v1.346.0'
+        commit: 'sha1-13841a643d859a0b8166ebb0211afbf488121be4'
         owner_id: 210414
         repo_id: 231208785
