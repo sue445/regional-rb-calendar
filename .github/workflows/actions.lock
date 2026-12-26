@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/build.yml':
         - 'act10ns/slack@v2.2.0'
         - 'actions/checkout@v7.0.1'
-        - 'google-github-actions/auth@v3.0.0'
+        - 'google-github-actions/auth@v3.1.0'
         - 'google-github-actions/setup-gcloud@v3.0.1'
         - 'ruby/setup-ruby@v1.351.0'
     '.github/workflows/dependabot-manager.yml': []
@@ -22,9 +22,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'google-github-actions/auth@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
+    'google-github-actions/auth@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-9f7340860df7cdfaba9f643d21e26ff0024a5e77'
         owner_id: 71461757
         repo_id: 407242578
     'google-github-actions/setup-gcloud@v3.0.1':
