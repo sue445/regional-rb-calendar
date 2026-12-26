@@ -9,6 +9,7 @@ workflows:
         - 'google-github-actions/auth@v3.1.0'
         - 'google-github-actions/setup-gcloud@v3.0.1'
         - 'ruby/setup-ruby@v1.351.0'
+    '.github/workflows/bundler-updater.yml': []
     '.github/workflows/dependabot-manager.yml': []
     '.github/workflows/verify-actions-lockfile.yml': []
 dependencies:
