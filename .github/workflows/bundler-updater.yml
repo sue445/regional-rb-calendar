@@ -9,6 +9,7 @@ jobs:
   build:
     uses: sue445/workflows/.github/workflows/bundler-updater.yml@main
     with:
+      repo-name: sue445/regional-rb-calendar
       client-id: ${{ vars.GH_APP_CLIENT_ID }}
       assignees: sue445
       auto-merge: true
