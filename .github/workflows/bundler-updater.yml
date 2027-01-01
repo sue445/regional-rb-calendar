@@ -13,6 +13,7 @@ jobs:
       client-id: ${{ vars.GH_APP_CLIENT_ID }}
       assignees: sue445
       auto-merge: true
+      ruby-version: .tool-versions
     secrets:
       private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
       slack-webhook: ${{ secrets.SLACK_WEBHOOK }}
